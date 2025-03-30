@@ -118,6 +118,7 @@ public class CustomerServiceImpl implements CustomerService {
         customer.setEmail(createCustomerRequest.getEmail());
         customer.setStatus("active");
         customer.setWarningCounter(0);
+        customer.setPresentStatus(false);
         customerRepository.save(customer);
         return "Added Successfully";
     }
